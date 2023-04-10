@@ -1,4 +1,6 @@
-# Ontwerpfase
+# Donderdag 09/02
+
+## Ontwerpfase
 Figma is een krachtig hulpmiddel voor het ontwerpen van websites. We hebben geleerd hoe we makkelijker een huisstijl kunnen toepassen in Figma door Hierarchie te maken, kleuren te creeeren en makkelijk deze op te kunnen halen en hoe we buttons mooier kunnen stylen.
 
 Hieronder kan je vinden hoe ik mee gedaan heb tijdens de workshop:
