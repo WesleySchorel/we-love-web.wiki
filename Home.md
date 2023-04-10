@@ -22,3 +22,11 @@ Valerie Fuchs vertelde ons over haar carriere switch en hoe deze ervaring was. Z
 ## Donderdag 09/02/2023
 We ♥ Web met Wes Oudshoorn over Playful Figma.
 In deze we love web heeft Wes Oudshoorn tips en tricks gegeven voor het ontwerpen in Figma. Het was een actiefe We love web waarbij we de tips en tricks live konden toepassen in onze eigen Figma bestanden. Leer hier meer: https://github.com/WesleySchorel/we-love-web/wiki/Donderdag-09-02
+
+## Vrijdag 24/02/2023
+We ♥ Web met Susan Lau, over Campspace, haar carrière, JSON APIs en data.
+Bij de deze We Love Web heeft Susan Lau verteld over haar ervaringen tussen Frontend en Backend, en heeft backend voorbeelden laten zien.
+
+## Vrijdag 31/03
+We ♥ Web met Cyd over accessibility in creative development.
+Tijdens deze We Love Web liet Cyd een mooie presentatie zien over accesibility bij websites die awards winnen, ze laat zien hoe sommige animaties gemaakt worden en hoe je kan voorkomen dat dezze animaties niet toegankelijkheid zijn.
