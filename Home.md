@@ -21,4 +21,4 @@ Valerie Fuchs vertelde ons over haar carriere switch en hoe deze ervaring was. Z
 
 ## Donderdag 09/02/2023
 We ♥ Web met Wes Oudshoorn over Playful Figma.
-In deze we love web heeft Wes Oudshoorn tips en tricks gegeven voor het ontwerpen in Figma. Het was een actiefe We love web waarbij we de tips en tricks live konden toepassen in onze eigen Figma bestanden. Leer hier meer:
+In deze we love web heeft Wes Oudshoorn tips en tricks gegeven voor het ontwerpen in Figma. Het was een actiefe We love web waarbij we de tips en tricks live konden toepassen in onze eigen Figma bestanden. Leer hier meer: https://github.com/WesleySchorel/we-love-web/wiki/Donderdag-09-02
